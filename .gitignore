@@ -9,3 +9,5 @@ venv/
 .coverage
 .coverage.*
 temp_uploads/
+vector_db/
+__pycache__/

@@ -1,0 +1,45 @@
+# Core AI/ML Libraries - Minimal versions
+langchain
+langchain-community
+langchain-openai
+llama-index
+llama-index-llms-openai
+llama-index-embeddings-openai
+llama-index-vector-stores-chroma
+llama-index-readers-file
+
+# Vector Database
+chromadb
+
+# Web Framework
+fastapi
+uvicorn
+streamlit
+
+# Data Processing
+pandas
+numpy
+pypdf
+python-docx
+python-multipart
+
+# MLflow for Experiment Tracking
+mlflow
+
+# Environment and Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# Utilities
+tqdm
+requests
+beautifulsoup4
+
+# Visualization
+plotly
+
+# Development
+pytest
+black
+flake8 
