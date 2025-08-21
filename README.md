@@ -1,19 +1,19 @@
-# Advanced RAG System mit LangChain und LlamaIndex
+# Advanced RAG System with LangChain and LlamaIndex
 
-Ein fortschrittliches Retrieval-Augmented Generation (RAG) System, das LangChain und LlamaIndex für intelligente Dokumentenverarbeitung und Frage-Antwort-Systeme kombiniert.
+An advanced Retrieval-Augmented Generation (RAG) system that combines LangChain and LlamaIndex for intelligent document processing and question-answering systems.
 
 ## 🚀 Features
 
-- **Multi-Modal Dokumentenverarbeitung**: PDF, DOCX, TXT, HTML
-- **Hybrid Retrieval**: Kombination aus Dense und Sparse Retrieval
-- **Intelligente Chunking**: Adaptive Textaufteilung basierend auf Semantik
-- **Vector Database**: ChromaDB für effiziente Ähnlichkeitssuche
-- **Web Interface**: Streamlit und FastAPI für Benutzerinteraktion
-- **Experiment Tracking**: MLflow Integration für A/B Testing
-- **Docker Deployment**: Containerisierte Bereitstellung
-- **Hybrid Cloud Ready**: Unterstützung für Private/Public Cloud Deployments
+- **Multi-Modal Document Processing**: PDF, DOCX, TXT, HTML
+- **Hybrid Retrieval**: Combination of Dense and Sparse Retrieval
+- **Intelligent Chunking**: Adaptive text splitting based on semantics
+- **Vector Database**: ChromaDB for efficient similarity search
+- **Web Interface**: Streamlit and FastAPI for user interaction
+- **Experiment Tracking**: MLflow integration for A/B testing
+- **Docker Deployment**: Containerized deployment
+- **Hybrid Cloud Ready**: Support for Private/Public Cloud deployments
 
-## 🏗️ Architektur
+## 🏗️ Architecture
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -37,25 +37,25 @@ Ein fortschrittliches Retrieval-Augmented Generation (RAG) System, das LangChain
 
 ## 📦 Installation
 
-1. **Virtuelle Umgebung aktivieren:**
+1. **Activate virtual environment:**
 ```bash
 source venv/bin/activate
 ```
 
-2. **Dependencies installieren:**
+2. **Install dependencies:**
 ```bash
 pip install -r requirements.txt
 ```
 
-3. **Environment Variables setzen:**
+3. **Set environment variables:**
 ```bash
 cp env.example .env
-# OpenAI API Key in .env eintragen
+# Add OpenAI API Key to .env
 ```
 
-## 🎯 Verwendung
+## 🎯 Usage
 
-### 1. Dokumentenverarbeitung
+### 1. Document Processing
 ```python
 from src.document_processor import DocumentProcessor
 
@@ -69,10 +69,10 @@ vector_store = processor.create_vector_store(documents)
 from src.rag_engine import RAGEngine
 
 rag = RAGEngine(vector_store)
-response = rag.query("Was ist Machine Learning?")
+response = rag.query("What is Machine Learning?")
 ```
 
-### 3. Web Interface starten
+### 3. Start Web Interface
 ```bash
 # Streamlit Interface
 streamlit run src/web/streamlit_app.py
@@ -81,7 +81,7 @@ streamlit run src/web/streamlit_app.py
 uvicorn src.web.fastapi_app:app --reload
 ```
 
-## 🔧 Konfiguration
+## 🔧 Configuration
 
 ### Environment Variables (.env)
 ```env
@@ -113,11 +113,11 @@ docker run -p 8501:8501 -p 8000:8000 rag-system
 
 ## 📊 Experiment Tracking
 
-Das System integriert MLflow für:
-- A/B Testing verschiedener Retrieval-Strategien
-- Performance-Monitoring
-- Model-Versioning
-- Hyperparameter-Optimierung
+The system integrates MLflow for:
+- A/B testing of different retrieval strategies
+- Performance monitoring
+- Model versioning
+- Hyperparameter optimization
 
 ## 🧪 Testing
 
@@ -125,12 +125,12 @@ Das System integriert MLflow für:
 pytest tests/
 ```
 
-## 📈 Performance Optimierung
+## 📈 Performance Optimization
 
-- **Hybrid Retrieval**: Kombination aus Dense und Sparse Retrieval
-- **Query Expansion**: Automatische Erweiterung von Benutzerfragen
-- **Reranking**: Zweistufige Relevanzbewertung
-- **Caching**: Intelligentes Caching von Embeddings und Responses
+- **Hybrid Retrieval**: Combination of Dense and Sparse Retrieval
+- **Query Expansion**: Automatic expansion of user queries
+- **Reranking**: Two-stage relevance assessment
+- **Caching**: Intelligent caching of embeddings and responses
 
 ## 🔒 Security Features
 
@@ -139,7 +139,7 @@ pytest tests/
 - Input Validation
 - Secure Document Processing
 
-## 📚 Dokumentation
+## 📚 Documentation
 
 - [LangChain Documentation](https://python.langchain.com/)
 - [LlamaIndex Documentation](https://docs.llamaindex.ai/)
@@ -147,12 +147,12 @@ pytest tests/
 
 ## 🤝 Contributing
 
-1. Fork das Repository
-2. Erstelle einen Feature Branch
-3. Committe deine Änderungen
-4. Push zum Branch
-5. Erstelle einen Pull Request
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
 ## 📄 License
 
-MIT License - siehe LICENSE Datei für Details. 
+MIT License - see LICENSE file for details. 
