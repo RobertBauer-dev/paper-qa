@@ -11,3 +11,10 @@ venv/
 temp_uploads/
 vector_db/
 __pycache__/
+*.pth
+*.so
+lambda-layer/
+lambda-package/
+*.zip
+rag-system-user_credentials.csv
+*.pkg
